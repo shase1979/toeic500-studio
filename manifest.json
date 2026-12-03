@@ -1,0 +1,17 @@
+{
+  "name": "TOEIC 500 Studio",
+  "short_name": "TOEIC 500",
+  "description": "スキマ時間でTOEIC 500〜600点を目指すリスニング・文法・単語トレーニングアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#1b2a4a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
